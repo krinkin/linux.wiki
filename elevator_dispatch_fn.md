@@ -21,11 +21,7 @@ non-zero, then it MUST have put request on the queue_head list.
 
 [from](https://lkml.org/lkml/2007/10/31/144)
 
-**elevator_dispatch_fn**, which are invoked at two places. 
-One is in ___elv_next_request_(), the other is _elv_drain_elevator_(). I 
-fail to figure out the exact condition to trigger the routine of 
-elv_drain_elevator(), from the source code, I know that it should 
-dispatch all the requests in pending queue to "request_queue", from 
-which the request is selected to dispatch into device driver. 
+# **elevator_dispatch_fn**, which are invoked at two places. 
+# One is in ___elv_next_request_(), the other is _elv_drain_elevator_().
 
 [from](http://www.gossamer-threads.com/lists/linux/kernel/1324367)
