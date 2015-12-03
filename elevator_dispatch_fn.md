@@ -25,6 +25,6 @@ non-zero, then it MUST have put request on the queue_head list.
 *  [___elv_next_request_()](http://lxr.free-electrons.com/source/block/blk.h#L123)
 which it is actually invoked by [blk_fetch_request](http://lxr.free-electrons.com/source/block/blk-core.c#L2278)
 Since requests are pulled by the  driver, it knows when to stop asking for more work. 
-*  [_elv_drain_elevator_()](http://lxr.free-electrons.com/source/block/elevator.c#L578) which called by [__blk_drain_queue](http://lxr.free-electrons.com/source/block/blk-core.c#L2278)
+*  [_elv_drain_elevator_()](http://lxr.free-electrons.com/source/block/elevator.c#L578) which called by [__blk_drain_queue](http://lxr.free-electrons.com/source/block/blk-core.c#L2278) for cleanup queue
 
 [from](http://www.gossamer-threads.com/lists/linux/kernel/1324367)
