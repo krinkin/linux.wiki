@@ -21,7 +21,7 @@ non-zero, then it MUST have put request on the queue_head list.
 
 [from](https://lkml.org/lkml/2007/10/31/144)
 
-# **elevator_dispatch_fn**, which are invoked at two places. 
-# One is in ___elv_next_request_(), the other is _elv_drain_elevator_().
+### **elevator_dispatch_fn**, which are invoked at two places. 
+ One is in ___elv_next_request_(), the other is _elv_drain_elevator_().
 
 [from](http://www.gossamer-threads.com/lists/linux/kernel/1324367)
