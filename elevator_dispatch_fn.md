@@ -23,6 +23,7 @@ non-zero, then it MUST have put request on the queue_head list.
 
 ### **elevator_dispatch_fn**,  invoked at two places. 
 *  [___elv_next_request_()](http://lxr.free-electrons.com/source/block/blk.h#L123)
+which it is actually invoked by [blk_fetch_request](http://lxr.free-electrons.com/source/block/blk-core.c#L2278)
 *  _elv_drain_elevator_().
 
 [from](http://www.gossamer-threads.com/lists/linux/kernel/1324367)
