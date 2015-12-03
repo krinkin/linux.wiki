@@ -1,6 +1,6 @@
-elevator_dispatch_fn() is in charge of putting request on the dispatch
-list. So it'll be called, if q->queue_head is empty to refill that. The
-core is __elv_next_request(), which is called when a block driver wants
+**elevator_dispatch_fn()** is in charge of putting request on the dispatch
+list. So it'll be called, if **q->queue_head** is empty to refill that. The
+core is **__elv_next_request()**, which is called when a block driver wants
 to queue more IO. The logic is essentially:
 ```
 elv_next_request()
