@@ -14,6 +14,7 @@ elv_next_request()
 }
 ```
 [source code](http://lxr.free-electrons.com/source/block/blk.h#L123)
+
 So if you queue_head is empty AND elevator_dispatch_fn returns 0, then
 no request is given to the driver. IF elevator_dispatch_fn returns
 non-zero, then it MUST have put request on the queue_head list.
